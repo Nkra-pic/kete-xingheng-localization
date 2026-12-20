@@ -48,6 +48,14 @@
       "dir": "data",
       "steam": "365360",
       "subtitle": "Battle Brothers · 科特星恒简体中文汉化"
+    },
+    {
+      "id": "numenera",
+      "name": "努蒙内拉",
+      "exe": "WIN/TidesOfNumenera.exe",
+      "dir": "WIN/TidesOfNumenera_Data",
+      "steam": "272270",
+      "subtitle": "Torment: Tides of Numenera · 科特星恒简体中文汉化"
     }
   ]
 }
