@@ -56,6 +56,14 @@
       "dir": "WIN/TidesOfNumenera_Data",
       "steam": "272270",
       "subtitle": "Torment: Tides of Numenera · 科特星恒简体中文汉化"
+    },
+    {
+      "id": "dominions6",
+      "name": "神域6",
+      "exe": "Dominions6.exe",
+      "dir": "data",
+      "steam": "2511500",
+      "subtitle": "Dominions 6 · 科特星恒简体中文汉化"
     }
   ]
 }
