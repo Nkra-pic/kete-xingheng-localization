@@ -64,6 +64,14 @@
       "dir": "data",
       "steam": "2511500",
       "subtitle": "Dominions 6 · 科特星恒简体中文汉化"
+    },
+    {
+      "id": "pillars1",
+      "name": "永恒之柱",
+      "exe": "PillarsOfEternity.exe",
+      "dir": "PillarsOfEternity_Data",
+      "steam": "291650",
+      "subtitle": "Pillars of Eternity · 科特星恒简体中文汉化"
     }
   ]
 }
